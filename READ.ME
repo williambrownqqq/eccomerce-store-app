@@ -1,0 +1,23 @@
+create project: nest new eccomerce-store-app
+
+ls
+
+cd .\eccomerce-store-app\
+
+install pnpm: npm install -g pnpm
+
+check the version: pnpm -v
+
+pnpm i @nestjs/typeorm typeorm postgres
+
+pnpm i @nestjs/config
+
+start local development server:
+
+pnpm run start:dev
+
++ i need to create db ecommerce in pgAdmin locally.
+
+nest g module database
+
+nest g resource user 
