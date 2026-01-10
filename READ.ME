@@ -20,11 +20,18 @@ pnpm run start:dev
 
 nest g module database
 
-nest g resource user 
+nest g resource user
 
 
+Install packages
+Locally (project root):  npm install class-validator class-transformer
 
+If running inside your Docker service:
+docker-compose exec ecommerce-app npm install class-validator class-transformer
+docker-compose up --build -d
 
+# Find your container name
+docker ps
 
 
 

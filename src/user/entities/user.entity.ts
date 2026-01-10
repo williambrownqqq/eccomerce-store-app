@@ -11,8 +11,12 @@ import { CartItem } from '../../cart-item/entities/cart-item.entity';
 
 @Entity('users')
 export class User {
-  @PrimaryGeneratedColumn('uuid')
-  id: string;
+  constructor(partial: Partial<User>) {
+    Object.assign(this, partial);
+  }
+
+  @PrimaryGeneratedColumn()
+  id: number;
 
   @Column({ unique: true })
   email: string;
